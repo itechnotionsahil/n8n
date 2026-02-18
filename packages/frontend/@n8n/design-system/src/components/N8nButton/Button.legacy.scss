@@ -14,7 +14,7 @@
  */
 
 /** @deprecated Use a semantic variant instead of success color */
-:global(.n8n-button--success) {
+.n8n-button--success {
 	--button--color--background: var(--color--success);
 	--button--color--background-hover: var(--color--success--shade-1);
 	--button--color--background-active: var(--color--success--shade-1);
@@ -31,7 +31,7 @@
 }
 
 /** @deprecated Use a semantic variant instead of warning color */
-:global(.n8n-button--warning) {
+.n8n-button--warning {
 	--button--color--background: var(--color--warning);
 	--button--color--background-hover: var(--color--warning--shade-1);
 	--button--color--background-active: var(--color--warning--shade-1);
